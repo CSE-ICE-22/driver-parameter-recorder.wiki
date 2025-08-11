@@ -28,8 +28,8 @@ The ESP32 firmware operates in a modular fashion to acquire data from sensors, f
 * Deletes or flags sent logs to avoid duplication
 
 4. Cloud Backend
-* Receives HTTP POST payloads (CSV/JSON)
-* Stores entries in a database (e.g., Firebase Firestore / MySQL)
+* Receives HTTP POST payloads (JSON)
+* Stores entries in a database (Mongo DB)
 * Runs background analytics (e.g., speed violations, impact detection)
 
 5. User Access Layer
