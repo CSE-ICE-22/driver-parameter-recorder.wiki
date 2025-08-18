@@ -6,13 +6,17 @@ The hardware architecture is built around the ESP32 microcontroller, which coord
 
 * Micro SD Card Module: Stores data locally before uploading to the cloud
 
-![Hardware Architecture](https://github.com/user-attachments/assets/09c70963-b17d-4be2-b696-9667981738e6)
+<img width="1242" height="662" alt="Hardware Architecture" src="https://github.com/user-attachments/assets/d824ad03-c622-47fa-b6bf-1f08c8ab85db" />
 
 ## Pin Mapping 
 
 ESP32 Pin | Connected Module | Function
 -- | -- | --
-GPIO21 | MPU6050 | I2C SDA
-GPIO22 | MPU6050 | I2C SCL
+GPIO22 | MPU6050 | I2C SDA
+GPIO21 | MPU6050 | I2C SCL
 GPIO16 | GPS RX | UART TX
 GPIO17 | GPS TX | UART RX
+GPIO5 | MicroSD Module | CS
+GPIO12 | MicroSD Module | MISO
+GPIO13 | MicroSD Module | MOSI
+GPIO14 | MicroSD Module | SCK
