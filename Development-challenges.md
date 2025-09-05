@@ -9,8 +9,8 @@
 * GPS module initialization time is longer than 15min
   * Power up GPS in an open area as much as possible
 
-* Accelerometer always showing gravity pull at the down direction
-  * Using both gyro and accelerometer data, find the down direction & subtract 9.8124 ms
-
 * GPS module shows garbage values before initialize
   * Used if statement to check date whether not equal to '2000-0-0' and save to SD
+
+* Accelerometer always showing gravity pull at the down direction (big issue)
+  * Using both gyro and accelerometer data, find the down direction & subtract 9.8124 ms
