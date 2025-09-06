@@ -14,3 +14,7 @@
 
 * Accelerometer always showing gravity pull at the down direction (big issue)
   * Using both gyro and accelerometer data, find the down direction & subtract 9.8124 ms
+<img width="1100" height="400" alt="Gravitational contribution removed" src="https://github.com/user-attachments/assets/5002b064-1f47-4d2b-8bca-76ebea3bcd1f" />
+
+* Whenever there is an error of sending data to cloud, it ends up with some unnecessary commas at the end of txt file. So that doesn't convert to json object properly.
+  * dfr
