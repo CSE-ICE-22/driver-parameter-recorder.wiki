@@ -22,6 +22,6 @@
   * To solve this problem, first I analyze the SD card write function and I add a valid key to every object I write. Then after successfuly written, flush the buffer for newly add the next object. 
   * Then I checked json convertion function and removed nested while loop to carefully inserted json object list creation logic. If there is a line in the SDcard without valid attribute, It doesn't enter to the list(It means there was a power failure when entering the details). If there is a power failure while reading the file, it is okay because SDcard has all the data saved. 
   
-<img width="1607" height="346" alt="Screenshot 2025-09-06 121016" src="https://github.com/user-attachments/assets/67c55390-76d6-4b29-97f9-37a5e64c54f4" />
+<img width="752" height="346" alt="Screenshot 2025-09-06 121016" src="https://github.com/user-attachments/assets/67c55390-76d6-4b29-97f9-37a5e64c54f4" />
   * After successfully converting the list, sends to cloud and clear the file.
 <img width="752" height="346" alt="Screenshot 2025-09-06 123012" src="https://github.com/user-attachments/assets/4d1a547d-bc73-45ee-ba47-670ad96f5462" />
