@@ -24,4 +24,4 @@
   
 <img width="1607" height="346" alt="Screenshot 2025-09-06 121016" src="https://github.com/user-attachments/assets/67c55390-76d6-4b29-97f9-37a5e64c54f4" />
   * After successfully converting the list, sends to cloud and clear the file.
-<img width="752" height="526" alt="Screenshot 2025-09-06 123012" src="https://github.com/user-attachments/assets/4d1a547d-bc73-45ee-ba47-670ad96f5462" />
+<img width="752" height="346" alt="Screenshot 2025-09-06 123012" src="https://github.com/user-attachments/assets/4d1a547d-bc73-45ee-ba47-670ad96f5462" />
