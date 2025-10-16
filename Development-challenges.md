@@ -26,3 +26,5 @@
 
   * After successfully converting the list, sends to cloud and clear the file.
 <img width="752" height="300" alt="Screenshot 2025-09-06 123012" src="https://github.com/user-attachments/assets/4d1a547d-bc73-45ee-ba47-670ad96f5462" />
+
+  * 
