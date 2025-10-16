@@ -27,4 +27,8 @@
   * After successfully converting the list, sends to cloud and clear the file.
 <img width="752" height="300" alt="Screenshot 2025-09-06 123012" src="https://github.com/user-attachments/assets/4d1a547d-bc73-45ee-ba47-670ad96f5462" />
 
-  * 
+  * When testing the device using bike, it generates a vibration by the motor, So gives a high noise value.
+    * Place the device on a sponge to absorb some of the vibrations.
+
+<img width="370" height="150" alt="Screenshot 2025-09-06 121016" src="https://github.com/user-attachments/assets/0cae705a-6812-4caa-a230-c830bf656873" />
+<img width="370" height="150" alt="Screenshot 2025-09-06 121016" src="https://github.com/user-attachments/assets/083b1b6c-b8c2-4a36-8c1f-6706fa567813" />
